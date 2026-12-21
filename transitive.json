@@ -1,0 +1,161 @@
+{
+  "@odata.count": 17,
+  "value": [
+    {
+      "id": "17e48c9d-69e3-456c-9f60-a4d890952ec7",
+      "displayName": "Sales and Marketing",
+      "groupTypes": [
+        "Unified"
+      ],
+      "securityEnabled": true,
+      "mailEnabled": true,
+      "visibility": "Public"
+    },
+    {
+      "id": "27913bec-5753-4946-85f8-8f81bd4337f6",
+      "displayName": "Tailspin Toys",
+      "groupTypes": [],
+      "securityEnabled": false,
+      "mailEnabled": true,
+      "visibility": null
+    },
+    {
+      "id": "2de0aaa5-3af6-49b4-9634-b1e18c77bd25",
+      "displayName": "Retail",
+      "groupTypes": [
+        "Unified"
+      ],
+      "securityEnabled": true,
+      "mailEnabled": true,
+      "visibility": "Private"
+    },
+    {
+      "id": "49819363-f6d9-42b5-a056-b38fe4210c46",
+      "displayName": "Leadership",
+      "groupTypes": [
+        "Unified"
+      ],
+      "securityEnabled": true,
+      "mailEnabled": true,
+      "visibility": "Private"
+    },
+    {
+      "id": "607077a3-2892-4ff2-a318-b09b6b3f9d4d",
+      "displayName": "Contoso Team",
+      "groupTypes": [
+        "Unified"
+      ],
+      "securityEnabled": true,
+      "mailEnabled": true,
+      "visibility": "Private"
+    },
+    {
+      "id": "61b06c3f-6623-458f-aced-5c32fef31f1c",
+      "displayName": "Northwind Traders",
+      "groupTypes": [],
+      "securityEnabled": false,
+      "mailEnabled": true,
+      "visibility": null
+    },
+    {
+      "id": "72845fef-ff0a-4631-b248-6ff464b96871",
+      "displayName": "Design",
+      "groupTypes": [
+        "Unified"
+      ],
+      "securityEnabled": false,
+      "mailEnabled": true,
+      "visibility": "Private"
+    },
+    {
+      "id": "7eea05b3-39b8-4959-bbf8-b748d6ad0e02",
+      "displayName": "Paralegals",
+      "groupTypes": [],
+      "securityEnabled": false,
+      "mailEnabled": true,
+      "visibility": null
+    },
+    {
+      "id": "893cf8e2-a755-4ed0-9145-13a6e26762a6",
+      "displayName": "Sales Team",
+      "groupTypes": [],
+      "securityEnabled": false,
+      "mailEnabled": true,
+      "visibility": null
+    },
+    {
+      "id": "a5389577-6232-47d5-ae5b-5528454f0bcb",
+      "displayName": "Contoso marketing",
+      "groupTypes": [
+        "Unified"
+      ],
+      "securityEnabled": false,
+      "mailEnabled": true,
+      "visibility": "Public"
+    },
+    {
+      "id": "bd8db648-5edb-4c2f-808b-8ac4a7a3c9ea",
+      "displayName": "U.S. Sales",
+      "groupTypes": [
+        "Unified"
+      ],
+      "securityEnabled": true,
+      "mailEnabled": true,
+      "visibility": "Private"
+    },
+    {
+      "id": "bf5ecc77-b70b-41f7-919b-fab75820c24e",
+      "displayName": "Mark 8 Project Team",
+      "groupTypes": [
+        "Unified"
+      ],
+      "securityEnabled": true,
+      "mailEnabled": true,
+      "visibility": "Public"
+    },
+    {
+      "id": "cbe9aa34-011f-4c4f-8d04-7d4aa52b5a9a",
+      "displayName": "sg-Sales and Marketing",
+      "groupTypes": [],
+      "securityEnabled": true,
+      "mailEnabled": false,
+      "visibility": "Public"
+    },
+    {
+      "id": "dd162c26-2864-4047-95ba-c09a4ec07ff3",
+      "displayName": "All Employees",
+      "groupTypes": [],
+      "securityEnabled": false,
+      "mailEnabled": true,
+      "visibility": null
+    },
+    {
+      "id": "e854b992-9926-449e-8ae6-4e7080f3f1d6",
+      "displayName": "Project Falcon",
+      "groupTypes": [],
+      "securityEnabled": false,
+      "mailEnabled": true,
+      "visibility": null
+    },
+    {
+      "id": "ef9468ec-389f-4a9d-b84b-04784aa1abf9",
+      "displayName": "Digital Initiative Public Relations",
+      "groupTypes": [
+        "Unified"
+      ],
+      "securityEnabled": true,
+      "mailEnabled": true,
+      "visibility": "Private"
+    },
+    {
+      "id": "f4eb47de-20f3-4a67-8068-7663fd6c680e",
+      "displayName": "Remote living",
+      "groupTypes": [
+        "Unified"
+      ],
+      "securityEnabled": false,
+      "mailEnabled": true,
+      "visibility": "Public"
+    }
+  ]
+}

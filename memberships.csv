@@ -1,0 +1,18 @@
+Group,Membership,Type,Security enabled,Visibility,Group ID
+All Employees,Direct,Distribution,No,Unspecified,dd162c26-2864-4047-95ba-c09a4ec07ff3
+Contoso marketing,Direct,Microsoft 365,No,Public,a5389577-6232-47d5-ae5b-5528454f0bcb
+Contoso Team,Direct,Microsoft 365,Yes,Private,607077a3-2892-4ff2-a318-b09b6b3f9d4d
+Design,Direct,Microsoft 365,No,Private,72845fef-ff0a-4631-b248-6ff464b96871
+Digital Initiative Public Relations,Direct,Microsoft 365,Yes,Private,ef9468ec-389f-4a9d-b84b-04784aa1abf9
+Leadership,Direct,Microsoft 365,Yes,Private,49819363-f6d9-42b5-a056-b38fe4210c46
+Mark 8 Project Team,Direct,Microsoft 365,Yes,Public,bf5ecc77-b70b-41f7-919b-fab75820c24e
+Northwind Traders,Direct,Distribution,No,Unspecified,61b06c3f-6623-458f-aced-5c32fef31f1c
+Paralegals,Direct,Distribution,No,Unspecified,7eea05b3-39b8-4959-bbf8-b748d6ad0e02
+Project Falcon,Direct,Distribution,No,Unspecified,e854b992-9926-449e-8ae6-4e7080f3f1d6
+Remote living,Direct,Microsoft 365,No,Public,f4eb47de-20f3-4a67-8068-7663fd6c680e
+Retail,Direct,Microsoft 365,Yes,Private,2de0aaa5-3af6-49b4-9634-b1e18c77bd25
+Sales and Marketing,Direct,Microsoft 365,Yes,Public,17e48c9d-69e3-456c-9f60-a4d890952ec7
+Sales Team,Direct,Distribution,No,Unspecified,893cf8e2-a755-4ed0-9145-13a6e26762a6
+sg-Sales and Marketing,Direct,Security,Yes,Public,cbe9aa34-011f-4c4f-8d04-7d4aa52b5a9a
+Tailspin Toys,Direct,Distribution,No,Unspecified,27913bec-5753-4946-85f8-8f81bd4337f6
+U.S. Sales,Direct,Microsoft 365,Yes,Private,bd8db648-5edb-4c2f-808b-8ac4a7a3c9ea
